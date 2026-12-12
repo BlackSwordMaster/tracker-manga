@@ -1,4 +1,361 @@
 {
   "manga": [],
-  "feeds": []
+  "feeds": [
+    {
+      "id": "mgeko",
+      "name": "Mgeko",
+      "entries": [
+        {
+          "id": "67cea499e4e31ded0508a0a651042d86607f8b22ea7c7ecd059487e25009cd8d",
+          "title": "God of Martial Arts (Original Translation)",
+          "chapter": "Chapter 1268-eng-li",
+          "url": "https://www.mgeko.cc/manga/god-of-martial-arts-orignal/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/7NgB-m.jpg"
+        },
+        {
+          "id": "7fdc57b00d53ee40927353dc8c36a6ced14f0f5cb461a1e35f585a43e7536a7a",
+          "title": "A Love Manual You Can Use From Today",
+          "chapter": "Chapter 21-eng-li",
+          "url": "https://www.mgeko.cc/manga/a-love-manual-you-can-use-from-today/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/a-love-manual-you-can-use-from-today.jpg"
+        },
+        {
+          "id": "fe04164dbaa91c846219d0e09e3c44da56eb4bc3246ff5d08862ff98010be82f",
+          "title": "The Seventh Prince Escapes His Uncertain Fate",
+          "chapter": "Chapter 34-eng-li",
+          "url": "https://www.mgeko.cc/manga/the-seventh-prince-escapes/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/q2313.jpg"
+        },
+        {
+          "id": "8ab7c1695d085811c109deacdccb51841c7dc0aadd9c0152e3de7466a9672ad3",
+          "title": "Only I Have an EX-Grade Summon",
+          "chapter": "Chapter 50-eng-li",
+          "url": "https://www.mgeko.cc/manga/mstn-only-i-have-an-ex-grade-summon/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/W8EoGk.png"
+        },
+        {
+          "id": "8bafe74b933a449cb2d2b3176e6c13250fda7edb4a945ee9676817725a8c6b09",
+          "title": "Reincarnated as a Mediocre Member of a Prestigious Family, I Used to Be the Strongest",
+          "chapter": "Chapter 37-eng-li",
+          "url": "https://www.mgeko.cc/manga/reincarnated-as-a-mediocre/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/nazar.webp"
+        },
+        {
+          "id": "3490343ee1f3ea5e706d97f2ac54d6bac9f600c52ab17df423fb704628542806",
+          "title": "Perfect Senior's Hide!",
+          "chapter": "Chapter 41-eng-li",
+          "url": "https://www.mgeko.cc/manga/n8cz-perfect-senior-s-hide/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/1vZwn4.png"
+        },
+        {
+          "id": "fcb7a36f2e472f225d4d4100bc41bfefc08513c646671ac3f48c943242dd9965",
+          "title": "How To Live As An Unlicensed Healer",
+          "chapter": "Chapter 175-eng-li",
+          "url": "https://www.mgeko.cc/manga/how-to-live-as-an-unlicensed-healer/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/how-to-live-as-an-unlicensed-healer.png"
+        },
+        {
+          "id": "3f7d8b817ea8d098bf08fb1ecc724aad0c9bb25c7c3c05af3994c39c471154e8",
+          "title": "I\u2019m Trapped In This Day For One Thousand Years",
+          "chapter": "Chapter 306-eng-li",
+          "url": "https://www.mgeko.cc/manga/im-trapped-in-this-day-for-one-thousand-years/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/im-trapped-in-this-day-for-one-thousand-years.png"
+        },
+        {
+          "id": "9671b1a809aaa74915f4c07257a2450fcc6193da0180027d68ec176bdd504e4d",
+          "title": "Please Don\u2019t Die!",
+          "chapter": "Chapter 48-eng-li",
+          "url": "https://www.mgeko.cc/manga/hktq-please-dont-die/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/R8RW7B.png"
+        },
+        {
+          "id": "e7f912308df247b9f72f6ba22a5a981ec7ea2ef06f790774975558e0c4338bc8",
+          "title": "Aristocrat\u2019s Revenge",
+          "chapter": "Chapter 61-eng-li",
+          "url": "https://www.mgeko.cc/manga/aristocrat-s-revenge/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/BLeKD2-m.jpg"
+        },
+        {
+          "id": "99048280df7693d1ac8a918b9a67015e46e32caca69e3a6b8fab64a5f14451b4",
+          "title": "Evolution Begins With A Big Tree",
+          "chapter": "Chapter 547-eng-li",
+          "url": "https://www.mgeko.cc/manga/evolution-begins-with-a-big-tree/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/cong-da-shu-kaishi-de-jinhua.png"
+        },
+        {
+          "id": "5373aeb00f89cd5f9581037080ee151de0eb3ee23e11f86a2320f7d8db4cda78",
+          "title": "Olympia of Infidelity",
+          "chapter": "Chapter 15-eng-li",
+          "url": "https://www.mgeko.cc/manga/olympia-of-infidelity/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/6bOn3p-m.jpg"
+        },
+        {
+          "id": "155fbe87098aa7e9b3c2e7c569ffbcae8f0af879c30e41fb3f3e0a15fc77dccc",
+          "title": "My Ruined Academy",
+          "chapter": "Chapter 108-eng-li",
+          "url": "https://www.mgeko.cc/manga/my-ruined-academy/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/my-ruined-academy.webp"
+        },
+        {
+          "id": "a6b1db24a3887c08d600acf98981c7af95526bd0a03a933ce0a6fd6d96977a5d",
+          "title": "Demon Life Starting from a Baby",
+          "chapter": "Chapter 19-eng-li",
+          "url": "https://www.mgeko.cc/manga/vper-demon-life-starting-from-a-baby/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/oaqWEj.jpg"
+        },
+        {
+          "id": "fa0390b9e78a7b500639f1b643aced8996a3879c23e3deed75a179d02242ab11",
+          "title": "Eternally Regressing Knight",
+          "chapter": "Chapter 112-8-eng-li",
+          "url": "https://www.mgeko.cc/manga/eternally-regressing-knight/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/sa.jpg"
+        },
+        {
+          "id": "5b33d35cdec9bc09f52db7248085e7d606d14e2e01506c93215b79ce54e63151",
+          "title": "Toki-san Want to Change Clothes",
+          "chapter": "Chapter 45-eng-li",
+          "url": "https://www.mgeko.cc/manga/toki-sensei-wa-kigaetai/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/toki-sensei-wa-kigaetai.webp"
+        },
+        {
+          "id": "c99469ccd9387c4a04ad75d1d9a1205cef72943ed6b5a6dbe041d8451c49b765",
+          "title": "Surviving as a Fourth-Class Extra in a Ruined World",
+          "chapter": "Chapter 22-eng-li",
+          "url": "https://www.mgeko.cc/manga/o5e2-metsubou-shita-sekai-de-4-kyu-ningen-to-shite-ikinokoru-houhou/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/surviving-as-a-fourth-class-extra-in-a-ruined-worl.ff3bc7.webp"
+        },
+        {
+          "id": "4a79f0bc7e376a072cc08680522941c17a84c39851cce0b4003b6c2b80ee855a",
+          "title": "First-Person Blood-Relative Perspective",
+          "chapter": "Chapter 34-eng-li",
+          "url": "https://www.mgeko.cc/manga/xies-first-person-blood-relative-perspective/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/d0X1nQ.jpg"
+        },
+        {
+          "id": "90eb23e3d1014dba335d4efad3b4c1c2c2132e6d760bfa150f61d840903b0686",
+          "title": "The Spirit Suppressing Museum",
+          "chapter": "Chapter 78-eng-li",
+          "url": "https://www.mgeko.cc/manga/i0nr-the-spirit-suppressing-museum/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/1775406482015-3f5oAw-1903.webp"
+        },
+        {
+          "id": "9024b2fd8fa9c3777dd84be074e7191244883b4e1f95a3609251d732747c9c29",
+          "title": "The S-Classes That I Raised",
+          "chapter": "Chapter 193-eng-li",
+          "url": "https://www.mgeko.cc/manga/the-s-classes-that-i-raised-mg1/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/the-s-classes-that-i-raised.webp"
+        },
+        {
+          "id": "32bb770f1518559c215a2d6066047b0f4544e2a7163ab0e86d350900e3cc23bc",
+          "title": "I Was Mistaken As a Monstrous Genius Actor",
+          "chapter": "Chapter 122-eng-li",
+          "url": "https://www.mgeko.cc/manga/i-was-mistaken-as-a-monstrous-genius-actor/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/1725172465-66d40af1d7bc8-iwasmistakenasamonstrousgeniusactor.jpg"
+        },
+        {
+          "id": "6ffeaf7185266ba35bb7de14df191b3df1ec99eba1ed597cdd61beb886ae7e94",
+          "title": "Superhuman Era",
+          "chapter": "Chapter 263-eng-li",
+          "url": "https://www.mgeko.cc/manga/superhuman-era/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/superhuman-era-2.jpg"
+        },
+        {
+          "id": "3b71664385f0237091a138669c339904fe95dd6f80bfc3f66e02dc65106b161c",
+          "title": "Thrown into Murim with an Instant-Kill Skill",
+          "chapter": "Chapter 6-eng-li",
+          "url": "https://www.mgeko.cc/manga/sq2p-thrown-into-murim-with-an-instant-kill-skill/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/106cff96f41e2c01362d7afe2124274960edec6e.jpg"
+        },
+        {
+          "id": "eedebf96cac86541e2ace80dfa4a36688528e61e23b9e9fe52e5faaa9a1f8401",
+          "title": "My Artifact Stats Stack Infinitely",
+          "chapter": "Chapter 6-eng-li",
+          "url": "https://www.mgeko.cc/manga/ccn6-my-artifact-stats-stack-infinitely/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/6ae56c589406a.jpg"
+        },
+        {
+          "id": "57b85b1c45a53ea7a185bed06b16a22680df53fa11186fa3999cc9b053e062db",
+          "title": "Fair Trade Commission",
+          "chapter": "Chapter 52-eng-li",
+          "url": "https://www.mgeko.cc/manga/fair-trade-commission/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/W8EEzv.webp"
+        },
+        {
+          "id": "9d4ff993e347255af7bfa0114cd5540f597376201f00a7bae88f21024c1c36bb",
+          "title": "Girls \u00d7 Vampire",
+          "chapter": "Chapter 43-eng-li",
+          "url": "https://www.mgeko.cc/manga/girl-x-vampire/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/R8RdWq-m.jpg"
+        },
+        {
+          "id": "d255cbd5c9c469a7f684b11ce706e545d16f05090e6935818af51660dea384ae",
+          "title": "WORTHLESS PROFESSION: DRAGON TAMER",
+          "chapter": "Chapter 313-eng-li",
+          "url": "https://www.mgeko.cc/manga/worthless-profession-dragon-tamer/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/worthless-profession-dragon-tamer.webp"
+        },
+        {
+          "id": "348e9bd314b04d596819fc10a5453dce0eabc168c8d22e9389ea04712a22c337",
+          "title": "Underboxer",
+          "chapter": "Chapter 45-eng-li",
+          "url": "https://www.mgeko.cc/manga/underboxer/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/R8RZMb.webp"
+        },
+        {
+          "id": "c4ce4eb478d75c293807f453218acfe63190e05c5a9ea918cdf607ffa3363777",
+          "title": "\u2605The Ultimate Tank Returns\u2605 Dominating With 10,000x Attack Speed",
+          "chapter": "Chapter 15-eng-li",
+          "url": "https://www.mgeko.cc/manga/o5lt-the-ultimate-tank-returns-dominating-with-10000x-attack-speed/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/7y0rzk.png"
+        },
+        {
+          "id": "a4ab5da468ffcabfabe959db32f5208d02240a4433fc688042ccff53542909f8",
+          "title": "The Efficiency Freak's Isekai Speedrun",
+          "chapter": "Chapter 16-eng-li",
+          "url": "https://www.mgeko.cc/manga/leop-the-efficiency-freak-s-isekai-speedrun/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/8ynxR5.png"
+        },
+        {
+          "id": "26fb2b977d03932d4de8f62c4d5e14877799d7cf998d9d509fe4dbbef048891e",
+          "title": "High Martial Arts: Genius Is Only the Threshold to Meeting Me!",
+          "chapter": "Chapter 49-eng-li",
+          "url": "https://www.mgeko.cc/manga/yvik-high-martial-arts-genius-is-only-the-threshold-to-meeting-me/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/yvik-high-martial-arts-genius-is-only-the-threshold-to-meeting-me.jpg"
+        },
+        {
+          "id": "ef151248fb16939d7e64d81adfa03a7d628d71a4aa900e4db6b245946e182885",
+          "title": "Heavenly Martial God ( Part 2 )",
+          "chapter": "Chapter 65-eng-li",
+          "url": "https://www.mgeko.cc/manga/heavenly-martial-artist-part-2/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/heavenly-martial-artist-part-2.jpg"
+        },
+        {
+          "id": "4e455b071f41cb9c4db782b975722fe42e2dbe591bd02631798fe51da02844ef",
+          "title": "Rebirth of the Thief Who Roamed The World",
+          "chapter": "Chapter 69-eng-li",
+          "url": "https://www.mgeko.cc/manga/3skk-rebirth-of-the-thief-who-roamed-the-world/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/2NvBQL.jpg"
+        },
+        {
+          "id": "2b0ffcf9aed8dfba9e4d9bdb1a31f228c273edbd455020641bdd02968ab2af03",
+          "title": "Star Martial God Technique",
+          "chapter": "Chapter 921-eng-li",
+          "url": "https://www.mgeko.cc/manga/star-martial-god-technique/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/cover_19.jpg"
+        },
+        {
+          "id": "df8b7cac59c83216d59b4fd3f950d7d8d2e4f302a51abe22dee4fdd53443975e",
+          "title": "The Ultimate Shut-In",
+          "chapter": "Chapter 109-eng-li",
+          "url": "https://www.mgeko.cc/manga/the-ultimate-shut-in/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/01JDW2FTNZ13M9JP358W39FR24-optimized.webp"
+        },
+        {
+          "id": "8b00f8cdaa82c057fa875dff2de442dffa570288637d921de7df672da0947453",
+          "title": "The Necromancer Who Spares No Expense",
+          "chapter": "Chapter 28-eng-li",
+          "url": "https://www.mgeko.cc/manga/the-necromancer-who-spares-no-expense/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/ex.webp"
+        },
+        {
+          "id": "eadb4890c691de08032f2eef7d69925a8c978cb08c18732aa2d2f3f413e9ffb4",
+          "title": "I'm Fine, Thank You, And You?",
+          "chapter": "Chapter 89-eng-li",
+          "url": "https://www.mgeko.cc/manga/i-m-fine-thank-you-and-you/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/i-m-fine-thank-you-and-you.webp"
+        },
+        {
+          "id": "e455b07d3665ff008c7b3c1f01768a919b8ba7d559d0a5c27f3a59280b6f6293",
+          "title": "Genius Grandson of the Loan Shark King",
+          "chapter": "Chapter 135-eng-li",
+          "url": "https://www.mgeko.cc/manga/genius-grandson-of-the-loan-shark-king/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/genius-grandson-of-the-loan-shark-king.jpg"
+        },
+        {
+          "id": "dcdc26e374596da8c7a4c6a0e8879b4269c6f47ca8bca479b942ccb386207895",
+          "title": "Green Skin",
+          "chapter": "Chapter 32-eng-li",
+          "url": "https://www.mgeko.cc/manga/eu39-green-skin/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/brBw3R.png"
+        },
+        {
+          "id": "855b825534f7f19be0bbfc0bb9d6d9587e4562147daa005e20c955901c1f07ec",
+          "title": "Magic Emperor",
+          "chapter": "Chapter 947-eng-li",
+          "url": "https://www.mgeko.cc/manga/magic-emperor-mg1/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/2026-05-16-01-38-06-1778938686956.jpg"
+        },
+        {
+          "id": "b68f90656ebbc0bbe69bc47b6c6e7731dd6f99eec96d68434adb598aa765f802",
+          "title": "The Former Hero Wants To Live Peacefully",
+          "chapter": "Chapter 34-eng-li",
+          "url": "https://www.mgeko.cc/manga/the-former-hero-wants-to-live-peacefully/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/the-former-hero-wants-to-live-peacefully.jpg"
+        },
+        {
+          "id": "ab1777082eb0b68be3c0a1118bdc422a26be7950070cfe30f6c9dca861c03ba6",
+          "title": "The Surviving Player: Unrivaled in the Second Death Game",
+          "chapter": "Chapter 71-eng-li",
+          "url": "https://www.mgeko.cc/manga/surviving-player-unrivaled/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/1764468260-692ba624a208f-f611af1e983589a90cff238eea422eef98eea5565527806009.webp"
+        },
+        {
+          "id": "7c3f3cbf90a4f6b050a46b338dd2903a6abc99904124845d861940583bd4f845",
+          "title": "Urban Dragon War",
+          "chapter": "Chapter 27-eng-li",
+          "url": "https://www.mgeko.cc/manga/scfi-long-zhan-dushi/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/EO8GKd.png"
+        },
+        {
+          "id": "16ee403a21f2b75fe85fce676ece94b81e81c6eb25c5f5fd76df15edeff34cee",
+          "title": "Killing Guard",
+          "chapter": "Chapter 22-eng-li",
+          "url": "https://www.mgeko.cc/manga/1ps1-killing-guard/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/7y03Nw.png"
+        },
+        {
+          "id": "71a5a2b93ff5fa4ca98356ea0cafc48b5bbb39452e113258966dc5506805f6f6",
+          "title": "Lord of Summons! Sudden Mutation",
+          "chapter": "Chapter 176-eng-li",
+          "url": "https://www.mgeko.cc/manga/lord-of-summons-sudden-mutation/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/JnvbZR.webp"
+        },
+        {
+          "id": "fa6cfe8e67196b33a35bcdbf089d258cf08173f5ee7deb6f087a976aa1736df6",
+          "title": "My Disciples Are All Big Villains",
+          "chapter": "Chapter 594-eng-li",
+          "url": "https://www.mgeko.cc/manga/my-disciples-are-all-big-villains/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/my-disciples-are-all-big-villains.png"
+        },
+        {
+          "id": "9092f41c8d5a584cb18b8428e00cb06bacc2b1b74b242af1b0e3cdd7f53cac69",
+          "title": "Steel-Eating Player",
+          "chapter": "Chapter 122-eng-li",
+          "url": "https://www.mgeko.cc/manga/steel-eating-player/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/steel-eating-player.png"
+        },
+        {
+          "id": "d5bd42ae5210489672af5137163be858d13b68e1c49ef20a956f5d0bdb3e8a5d",
+          "title": "Online Game: I Can Evolve Everything (Remake)",
+          "chapter": "Chapter 44-eng-li",
+          "url": "https://www.mgeko.cc/manga/iuo4-online-game-i-can-evolve-everything-remake/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/jxXmbQ.webp"
+        },
+        {
+          "id": "f19f7880abdc11888d3cf87b1b3e3ace3db0c3eae09305065c606724f8eab624",
+          "title": "Gatekeeper Of The Boundless World",
+          "chapter": "Chapter 220-eng-li",
+          "url": "https://www.mgeko.cc/manga/gatekeeper-of-the-boundless-world/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/gatekeeper-of-the-boundless-world.webp"
+        },
+        {
+          "id": "9a302712683d85d7901b1f969fc39fc8afb84971c819b6fe88c94337750708cd",
+          "title": "The Reproducer of Creation Magic",
+          "chapter": "Chapter 35-5-eng-li",
+          "url": "https://www.mgeko.cc/manga/the-reproducer-of-creation-magic/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/the-reproducer-of-creation-magic.jpg"
+        }
+      ]
+    }
+  ]
 }
