@@ -6,6 +6,90 @@
       "name": "Mgeko",
       "entries": [
         {
+          "id": "82fe92ec46cb0c99c90b6fa1c3a934609319f822d4bede3e8ea5037864f9f1af",
+          "title": "The witch of Stia",
+          "chapter": "Chapter 5-eng-li",
+          "url": "https://www.mgeko.cc/manga/the-witch-of-stia/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/the-witch-of-stia.jpg"
+        },
+        {
+          "id": "5ac2812529250b6d06ad4b415dd08f5022c1e7c18e60d6119ee2e0d7e69c3ff2",
+          "title": "Another Typical Fantasy Romance",
+          "chapter": "Chapter 185-eng-li",
+          "url": "https://www.mgeko.cc/manga/another-typical-fantasy-romance/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/5pM0qm.jpg"
+        },
+        {
+          "id": "f95c1c7ea26d54d9a55606793065e96eafafdd59699c16aae59c754ddf59f52e",
+          "title": "Self-Glorification",
+          "chapter": "Chapter 33-eng-li",
+          "url": "https://www.mgeko.cc/manga/self-glorification/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/nR28E0.png"
+        },
+        {
+          "id": "1b6a419e24c5ab54d023eb322604b24fee2893d2713f0d1932b53c02ac104ff4",
+          "title": "How To Live As An Unlicensed Healer",
+          "chapter": "Chapter 176-eng-li",
+          "url": "https://www.mgeko.cc/manga/how-to-live-as-an-unlicensed-healer/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/how-to-live-as-an-unlicensed-healer.png"
+        },
+        {
+          "id": "5093411736af934259809b43a5beaa27d8b476370c651f86fab5e09d8340c6b8",
+          "title": "A Villain's Will to Survive",
+          "chapter": "Chapter 76-eng-li",
+          "url": "https://www.mgeko.cc/manga/a-villains-will-to-survive/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/zxzwes.webp"
+        },
+        {
+          "id": "b90480f00af7325f6ed9a3fb49242e5c19d086d6246a7917a364132d28e18c20",
+          "title": "Kagurabachi",
+          "chapter": "Chapter 143-eng-li",
+          "url": "https://www.mgeko.cc/manga/kagura-bachi/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/kagura-bachi.jpg"
+        },
+        {
+          "id": "c4b7d057e0ea69e7d81bfda176b82b2f09a7a8d731e089c12da526ac18095df4",
+          "title": "My Ruined Academy",
+          "chapter": "Chapter 109-eng-li",
+          "url": "https://www.mgeko.cc/manga/my-ruined-academy/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/my-ruined-academy.webp"
+        },
+        {
+          "id": "c56c759d6ce3e5d8e13ca14ff7ba7d8ae3be2946cbb05e6b121c505435f81bda",
+          "title": "A Love Manual You Can Use From Today",
+          "chapter": "Chapter 22-eng-li",
+          "url": "https://www.mgeko.cc/manga/a-love-manual-you-can-use-from-today/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/a-love-manual-you-can-use-from-today.jpg"
+        },
+        {
+          "id": "ba0716a5f00b8c1459997aa4b2b5c3c74d8b45ed196862fc433171f6a4bddd41",
+          "title": "First-Person Blood-Relative Perspective",
+          "chapter": "Chapter 35-eng-li",
+          "url": "https://www.mgeko.cc/manga/xies-first-person-blood-relative-perspective/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/d0X1nQ.jpg"
+        },
+        {
+          "id": "15df234b4fcf8f4520f36bf65c1e874fb962ec8c1a43645e66ade2d81d23e811",
+          "title": "The Efficiency Freak's Isekai Speedrun",
+          "chapter": "Chapter 17-eng-li",
+          "url": "https://www.mgeko.cc/manga/leop-the-efficiency-freak-s-isekai-speedrun/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/8ynxR5.png"
+        },
+        {
+          "id": "dd2c9c2a0fdacf7395e12e572f5ec902aa43aecf854e21e7668d000190f7e397",
+          "title": "WORTHLESS PROFESSION: DRAGON TAMER",
+          "chapter": "Chapter 315-eng-li",
+          "url": "https://www.mgeko.cc/manga/worthless-profession-dragon-tamer/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/worthless-profession-dragon-tamer.webp"
+        },
+        {
+          "id": "bed3ebf1ca0a1559c26a7915dae88bd19e82cc6f208b7bd8bbd501d76a5d6659",
+          "title": "Bari, The Thunder That Awakens the Stars",
+          "chapter": "Chapter 43-eng-li",
+          "url": "https://www.mgeko.cc/manga/bari-the-thunder-that-awakens-the-stars/",
+          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/1760056730-68e8559aacf9c-8938b4d159c384f088aa5b155b5b6aff8bd2acdb4806237785.webp"
+        },
+        {
           "id": "463a3e6f8ec8fdd2d9e80428a2e293f6e0317bc85d2385f41b1e780b7b3fd7a8",
           "title": "My Artifact Stats Stack Infinitely",
           "chapter": "Chapter 7-eng-li",
@@ -270,90 +354,6 @@
           "chapter": "Chapter 45-eng-li",
           "url": "https://www.mgeko.cc/manga/i-turn-skills-into-broken/",
           "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/Manhwa.png"
-        },
-        {
-          "id": "5c505d803e0e7de895fca6fe45ffae9fde925d670fe7fbc935ee1cce7e91eeb0",
-          "title": "I, the Saint Venerable's Assistant, Have Become Invincible",
-          "chapter": "Chapter 18-eng-li",
-          "url": "https://www.mgeko.cc/manga/4t2w-i-the-saint-venerable-s-assistant-have-become-invincible/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/59ca109bcb8a78813a8fdd859723582cb7cacbaa.jpg"
-        },
-        {
-          "id": "2ad482b09d4d0356a4a437d971cc035cff1319ca4ee3e05f62f031c41ca35586",
-          "title": "Counterattack of the Ugly Orcs",
-          "chapter": "Chapter 29-1-eng-li",
-          "url": "https://www.mgeko.cc/manga/counterattack-of-the-ugly-orcs/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/ez3vnM-m.jpg"
-        },
-        {
-          "id": "c61007aa64b7038dd058edbfcb5aed0e68e5f2359061b76c0466cb6aa39fe8d8",
-          "title": "The Wolf's Forest",
-          "chapter": "Chapter 10-eng-li",
-          "url": "https://www.mgeko.cc/manga/7ln9-the-wolf-s-forest/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/400d4abbcc98ab7d298241c1b61376b2462e0e6a.jpg"
-        },
-        {
-          "id": "80dfd6528f418c705645f20b921b0a812ccea5b1b00bf70ce3ad5f780737f0a3",
-          "title": "Kyou mo E ni Kaita Mochi ga Umai",
-          "chapter": "Chapter 56-eng-li",
-          "url": "https://www.mgeko.cc/manga/kyou-mo-e-ni-kaita-mochi-ga-umai/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/kyou-mo-e-ni-kaita-mochi-ga-umai.jpg"
-        },
-        {
-          "id": "4a15381f1098de5cbca410b0efa16d9472054dbfcaca3dec7e4fa0f5749e2502",
-          "title": "Nightmare Realm Summoner",
-          "chapter": "Chapter 24-eng-li",
-          "url": "https://www.mgeko.cc/manga/eg2b-nightmare-realm-summoner/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/Z8p6K3.png"
-        },
-        {
-          "id": "915d9e33406b46f330a32ec83b3de6b77fd4484f89e84d4550a8c5b485ce1c06",
-          "title": "The Best Martial Arts Instructor In The World",
-          "chapter": "Chapter 111-eng-li",
-          "url": "https://www.mgeko.cc/manga/the-best-martial-arts-instructor-in-the-world/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/the-best-martial-arts-instructor-in-the-world.png"
-        },
-        {
-          "id": "20e8854140f9e2b0320be2dabafb78a94556fe0c6e7808a8897e91dd3ce9e3b7",
-          "title": "I\u2019ll Spend My Fortune to Become the Strongest Before the Game Ends",
-          "chapter": "Chapter 33-eng-li",
-          "url": "https://www.mgeko.cc/manga/ill-spend-my-fortune-to-become-the-strongest/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/gr2.webp"
-        },
-        {
-          "id": "b2e82ca6ea8f88d86842433f56f04520b5a02de0b630e9f5716e7a7f38fd0ca0",
-          "title": "Surviving as a Fourth-Class Extra in a Ruined World",
-          "chapter": "Chapter 23-eng-li",
-          "url": "https://www.mgeko.cc/manga/o5e2-metsubou-shita-sekai-de-4-kyu-ningen-to-shite-ikinokoru-houhou/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/surviving-as-a-fourth-class-extra-in-a-ruined-worl.ff3bc7.webp"
-        },
-        {
-          "id": "8a8faf61f2f684dd71e958c484cfe0fba016bbe805c1522a59efa6283a2697a6",
-          "title": "Fortis Sancta: Three Shall Come",
-          "chapter": "Chapter 25-eng-li",
-          "url": "https://www.mgeko.cc/manga/r36f-fortis-sancta-three-shall-come/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/x7aYpD.png"
-        },
-        {
-          "id": "fe67327273fbb1315fb4649ee257b371ac1545d6c4416915ac7b964812f79059",
-          "title": "Who Let Him Cultivate Immortality",
-          "chapter": "Chapter 44-eng-li",
-          "url": "https://www.mgeko.cc/manga/yooc-who-let-him-cultivate-immortality/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/D4wR4Y.jpg"
-        },
-        {
-          "id": "ce36a933bf66d8918b394a23137ca05989ceaba9b0a3e7cae247e6fb7846ef33",
-          "title": "Game Invasion: Awaken Dual Talents at the Start!",
-          "chapter": "Chapter 18-eng-li",
-          "url": "https://www.mgeko.cc/manga/y3g0-youxi-ruqiv-kaiju-juexing-shuang-tianci/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/ezN7K5.png"
-        },
-        {
-          "id": "4ca736f5d05c307199ee0438bd6fe1b5ae0339310eb86ac22be888934f6d80b9",
-          "title": "Global Beast Taming: Awakening an SSS-level Talent at the Start",
-          "chapter": "Chapter 27-eng-li",
-          "url": "https://www.mgeko.cc/manga/pn6x-quanqiu-yushou-kaiju-juexing-sss-ji-tianfu/",
-          "cover": "https://imgsrv5.com/avatar/288x412/media/manga_covers/4k0qaz.png"
         }
       ]
     }
